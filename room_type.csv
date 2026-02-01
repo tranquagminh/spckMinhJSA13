@@ -1,0 +1,100 @@
+1,Single Room,1,Standard,1,1,20,50
+2,Double Room,2,Standard,2,2,30,80
+3,Twin Room,1,Standard,2,2,28,75
+4,Triple Room,3,Standard,3,3,40,100
+5,Quad Room,2,Standard,4,4,50,130
+6,Single Deluxe,4,Deluxe,1,1,25,80
+7,Double Deluxe,5,Deluxe,2,2,35,120
+8,Twin Deluxe,3,Deluxe,2,2,35,115
+9,Triple Deluxe,6,Deluxe,3,3,48,150
+10,Family Deluxe,4,Deluxe,4,5,60,180
+11,Junior Suite,7,Suite,2,2,50,200
+12,Executive Suite,8,Suite,2,3,65,280
+13,Family Suite,5,Suite,3,5,80,350
+14,Presidential Suite,10,Suite,3,4,120,500
+15,Royal Suite,10,Suite,4,6,150,800
+16,Economy Single,1,Economy,1,1,15,35
+17,Economy Double,1,Economy,2,2,22,55
+18,Economy Twin,2,Economy,2,2,22,50
+19,Economy Triple,2,Economy,3,3,30,70
+20,Budget Room,1,Economy,1,2,18,40
+21,Premium Single,6,Premium,1,1,28,100
+22,Premium Double,7,Premium,2,2,40,150
+23,Premium Twin,8,Premium,2,2,42,145
+24,Premium Triple,9,Premium,3,4,55,200
+25,Premium Family,7,Premium,4,6,75,280
+26,VIP Single,9,VIP,1,1,35,150
+27,VIP Double,10,VIP,2,2,50,220
+28,VIP Suite,10,VIP,2,3,70,350
+29,VIP Family,10,VIP,3,5,90,450
+30,VIP Penthouse,10,VIP,4,6,130,700
+31,Standard Studio,3,Standard,1,2,25,65
+32,Deluxe Studio,5,Deluxe,1,2,32,95
+33,Premium Studio,8,Premium,2,2,38,130
+34,Connecting Room,4,Standard,4,4,55,140
+35,Accessible Room,1,Standard,2,2,35,85
+36,Ocean View Single,6,Deluxe,1,1,26,90
+37,Ocean View Double,7,Deluxe,2,2,38,135
+38,Mountain View Room,5,Premium,2,2,40,140
+39,Garden View Room,2,Standard,2,2,32,90
+40,Pool View Suite,4,Suite,2,3,55,250
+41,Honeymoon Suite,9,Suite,1,2,60,320
+42,Bridal Suite,10,Suite,2,2,75,400
+43,Loft Room,3,Deluxe,2,3,45,160
+44,Duplex Suite,8,Suite,3,4,95,420
+45,Apartment Room,4,Premium,2,4,70,250
+46,Penthouse Standard,10,Standard,2,2,45,120
+47,Corner Room,6,Deluxe,2,2,42,130
+48,Balcony Room,5,Premium,2,2,38,145
+49,Terrace Suite,7,Suite,2,3,65,300
+50,Rooftop Suite,10,Suite,3,4,100,550
+51,Single Economy Plus,2,Economy,1,1,18,42
+52,Double Economy Plus,3,Economy,2,2,25,62
+53,Standard King,4,Standard,1,2,30,85
+54,Deluxe King,6,Deluxe,1,2,36,125
+55,Premium King,8,Premium,1,2,42,170
+56,Suite King,9,Suite,1,2,55,240
+57,Standard Queen,3,Standard,1,2,28,78
+58,Deluxe Queen,5,Deluxe,1,2,34,118
+59,Premium Queen,7,Premium,1,2,40,160
+60,Suite Queen,8,Suite,1,2,52,230
+61,Dormitory 4 Beds,1,Economy,4,4,35,45
+62,Dormitory 6 Beds,1,Economy,6,6,50,60
+63,Dormitory 8 Beds,2,Economy,8,8,65,75
+64,Capsule Single,1,Economy,1,1,8,25
+65,Capsule Double,1,Economy,2,2,12,40
+66,Japanese Tatami,3,Standard,2,3,30,95
+67,Traditional Room,2,Standard,2,2,28,80
+68,Modern Loft,6,Deluxe,2,2,45,155
+69,Minimalist Room,4,Standard,1,1,22,60
+70,Luxury Single,8,VIP,1,1,32,140
+71,Luxury Double,9,VIP,2,2,48,210
+72,Luxury Suite,10,VIP,2,3,68,340
+73,Grand Suite,10,Suite,3,5,110,600
+74,Ambassador Suite,10,VIP,4,6,140,750
+75,Cabana Room,1,Deluxe,2,2,40,140
+76,Bungalow Single,1,Premium,1,2,35,120
+77,Bungalow Double,1,Premium,2,3,50,180
+78,Beach House Suite,1,Suite,3,5,85,380
+79,Lake View Room,3,Deluxe,2,2,38,130
+80,City View Single,7,Standard,1,1,22,70
+81,City View Double,8,Standard,2,2,32,95
+82,Skyline Suite,10,Premium,2,3,58,260
+83,Business Single,5,Standard,1,1,24,75
+84,Business Double,6,Standard,2,2,34,100
+85,Business Suite,8,Deluxe,2,2,48,180
+86,Executive Room,9,Premium,2,2,45,195
+87,Executive King,9,Premium,1,2,50,210
+88,Club Room,7,Deluxe,2,2,40,150
+89,Club Suite,9,Suite,2,3,62,290
+90,Spa Room,5,Deluxe,2,2,45,165
+91,Spa Suite,7,Suite,2,2,60,280
+92,Wellness Suite,8,Premium,2,3,68,310
+93,Romantic Room,6,Deluxe,1,2,38,145
+94,Anniversary Suite,9,Suite,1,2,58,300
+95,Family Standard,2,Standard,3,4,48,115
+96,Family Premium,5,Premium,4,5,68,230
+97,Kids Room,3,Standard,4,4,45,105
+98,Pet Friendly Room,2,Standard,2,2,35,95
+99,Smoking Room,4,Economy,2,2,25,65
+100,Non-Smoking Suite,7,Suite,2,2,52,220

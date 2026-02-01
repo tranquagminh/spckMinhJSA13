@@ -1,0 +1,100 @@
+1,Cozy Homestay,123 Main St,City A,Inhert
+2,Luxury Hotel,456 Elm St,City B,5,4.9
+3,Beach Resort,789 Ocean Ave,City C,4,yes,4.8
+4,Mountain Villa,101 Forest Rd,City D,yes,yes,yes,no,20,330
+5,CruiseShip Villa,111 River Blvd,City E,no,yes,yes,yes,yes,30,500
+6,Green Garden Homestay,543 Park Ln,City F,4.0
+7,Grand Palace Hotel,789 King St,City G,4,4.9
+8,Sunset Resort,654 Beach Rd,City H,3,yes,4.5
+9,Lakeside Villa,444 Lake Dr,City A,yes,no,yes,yes,15,280
+10,Ocean Dream CruiseShip,222 Harbor Ave,City B,yes,yes,yes,yes,no,50,800
+11,Sunny Homestay,234 Sunrise Blvd,City C,4.5
+12,Royal Hotel,222 Queen Ave,City D,5,4.7
+13,Paradise Resort,333 Island Rd,City E,5,yes,4.9
+14,Cozy Corner Villa,567 Cozy St,City F,yes,yes,yes,no,10,320
+15,Sea Explorer CruiseShip,333 Dock St,City G,yes,no,yes,yes,yes,40,650
+16,Bamboo Homestay,555 Green St,City H,3.8
+17,Central Hotel,666 Downtown Ave,City A,3,4.2
+18,Tropical Resort,777 Palm Rd,City B,4,no,4.6
+19,Hillside Villa,131 Hill Rd,City C,no,yes,yes,yes,12,250
+20,Tropical Oasis CruiseShip,210 Palm Tree Ln,City T,yes,yes,yes,no,yes,20,700
+21,Riverside Homestay,888 River Ln,City D,4.4
+22,Sky Tower Hotel,999 Cloud St,City E,5,4.8
+23,Golden Beach Resort,121 Sand Ave,City F,5,yes,5.0
+24,Peaceful Villa,171 Calm Dr,City G,yes,yes,no,no,8,200
+25,Atlantic Voyager CruiseShip,444 Marina Blvd,City H,no,yes,yes,yes,yes,60,900
+26,Happy Homestay,141 Joy St,City A,3.9
+27,Diamond Hotel,151 Gem Ave,City B,4,4.5
+28,Crystal Resort,161 Clear Rd,City C,3,no,4.1
+29,Garden Villa,211 Flower Dr,City D,yes,no,yes,yes,25,400
+30,Pacific Princess CruiseShip,555 Ocean Port,City E,yes,yes,no,yes,no,45,750
+31,Backpacker Homestay,221 Travel St,City F,3.2
+32,Business Hotel,231 Corporate Ave,City G,4,4.4
+33,Island Resort,241 Lagoon Rd,City H,5,yes,4.8
+34,Modern Villa,251 Tech Dr,City A,no,no,yes,yes,18,350
+35,Caribbean Star CruiseShip,666 Bay Ave,City B,yes,yes,yes,yes,yes,70,1000
+36,Traditional Homestay,261 Heritage St,City C,4.6
+37,Boutique Hotel,271 Fashion Ave,City D,4,4.6
+38,Mountain Resort,281 Peak Rd,City E,4,no,4.3
+39,Luxury Villa,291 Rich Dr,City F,yes,yes,yes,yes,30,500
+40,Mediterranean Dream CruiseShip,777 Port Ln,City G,no,no,yes,yes,yes,35,600
+41,Family Homestay,301 Home St,City H,4.1
+42,Airport Hotel,311 Flight Ave,City A,3,4.0
+43,Jungle Resort,321 Wild Rd,City B,3,yes,4.2
+44,Beachfront Villa,331 Shore Dr,City C,yes,yes,yes,no,22,450
+45,Nordic Explorer CruiseShip,888 Fjord St,City D,yes,yes,yes,no,no,55,850
+46,Quiet Homestay,341 Silent St,City E,4.3
+47,Convention Hotel,351 Meeting Ave,City F,5,4.5
+48,Spa Resort,361 Wellness Rd,City G,5,yes,4.9
+49,Countryside Villa,371 Farm Dr,City H,no,yes,yes,no,16,300
+50,Sunset Horizon CruiseShip,999 Sunset Pier,City A,yes,no,yes,yes,yes,25,550
+51,Artist Homestay,381 Creative St,City B,4.7
+52,Historic Hotel,391 Old Ave,City C,4,4.3
+53,Eco Resort,401 Nature Rd,City D,4,no,4.4
+54,Sunset Villa,411 Evening Dr,City E,yes,no,no,yes,14,270
+55,Royal Caribbean CruiseShip,123 Royal Dock,City F,yes,yes,yes,yes,yes,80,1200
+56,Student Homestay,421 Campus St,City G,3.0
+57,Marina Hotel,431 Harbor Ave,City H,4,4.6
+58,Desert Resort,441 Sand Rd,City A,3,no,3.9
+59,Infinity Villa,451 Horizon Dr,City B,yes,yes,yes,yes,28,480
+60,Blue Ocean CruiseShip,234 Wave Ave,City C,no,yes,no,yes,yes,42,680
+61,Charm Homestay,461 Sweet St,City D,4.4
+62,Executive Hotel,471 Boss Ave,City E,5,4.8
+63,Waterfall Resort,481 Cascade Rd,City F,4,yes,4.7
+64,Serene Villa,491 Peace Dr,City G,no,no,yes,no,10,220
+65,Island Hopper CruiseShip,345 Island Port,City H,yes,yes,yes,no,yes,38,720
+66,Adventure Homestay,501 Thrill St,City A,3.7
+67,Skyline Hotel,511 View Ave,City B,5,4.7
+68,Rainforest Resort,521 Green Rd,City C,4,yes,4.5
+69,Classic Villa,531 Vintage Dr,City D,yes,yes,no,yes,20,380
+70,Aurora Borealis CruiseShip,456 Northern Pier,City E,no,no,yes,yes,no,48,780
+71,Minimalist Homestay,541 Simple St,City F,4.0
+72,Heritage Hotel,551 Ancient Ave,City G,4,4.4
+73,Aurora Resort,561 Northern Rd,City H,5,yes,4.9
+74,Private Villa,571 Secret Dr,City A,yes,no,yes,yes,6,190
+75,Coral Reef CruiseShip,567 Reef Harbor,City B,yes,yes,yes,yes,yes,65,950
+76,Nomad Homestay,581 Wander St,City C,3.6
+77,Plaza Hotel,591 Square Ave,City D,3,4.1
+78,Oasis Resort,601 Spring Rd,City E,4,no,4.3
+79,Royal Villa,611 Crown Dr,City F,yes,yes,yes,yes,35,550
+80,Mystic Seas CruiseShip,678 Mystery Dock,City G,no,yes,yes,no,yes,52,820
+81,Local Homestay,621 Native St,City H,4.5
+82,Express Hotel,631 Quick Ave,City A,3,3.8
+83,Lagoon Resort,641 Blue Rd,City B,4,yes,4.6
+84,Elegant Villa,651 Grace Dr,City C,no,yes,no,yes,24,420
+85,Tropical Thunder CruiseShip,789 Thunder Bay,City D,yes,yes,yes,yes,no,58,880
+86,Coastal Homestay,661 Beach St,City E,4.2
+87,Grand Hotel,671 Majestic Ave,City F,5,4.9
+88,Serenity Resort,681 Tranquil Rd,City G,5,no,4.7
+89,Panorama Villa,691 View Dr,City H,yes,no,yes,no,19,340
+90,Voyage Master CruiseShip,890 Captain Pier,City A,yes,yes,no,yes,yes,75,1100
+91,Zen Homestay,701 Calm St,City B,4.8
+92,Prestige Hotel,711 Elite Ave,City C,5,5.0
+93,Harmony Resort,721 Balance Rd,City D,4,yes,4.5
+94,Dreamland Villa,731 Fantasy Dr,City E,yes,yes,yes,yes,32,520
+95,Golden Voyage CruiseShip,901 Gold Harbor,City F,no,yes,yes,yes,yes,44,730
+96,Comfort Homestay,741 Easy St,City G,3.5
+97,Premier Hotel,751 First Ave,City H,4,4.3
+98,Bliss Resort,761 Happy Rd,City A,3,yes,4.0
+99,Summit Villa,771 Top Dr,City B,no,no,no,yes,11,230
+100,Emerald Cruise CruiseShip,999 Emerald Port,City C,yes,yes,yes,no,yes,62,920
